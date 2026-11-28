@@ -1,6 +1,14 @@
 # Assignment 1 — Computer Networks
-**Student:** Abduhoo
 **Institute of Space Technology — Computer Science, 2024–2028**
+
+**Group members:**
+| Name | Registration No. |
+|---|---|
+| Fatima Asad | 250201007 |
+| Hareem Ahad | 250201039 |
+| Abduhoo Bin Nasir | 250201043 |
+| M. Aamir Saifi | 250201069 |
+| M. Abdullah Mehmood Khan Niazi | 250201107 |
 
 Built and tested on Fedora KDE (g++, C++17). All programs use the portable
 socket layer `net.hpp` from Tutorial 3.
