@@ -1,21 +1,31 @@
 # Computer Networks — Assignment 1
 
-Solo submission. Built and test-run on Fedora/Linux with g++ (C++17).
+Built and test-run on Fedora/Linux with g++ (C++17).
+
+## Group members
+
+| Name | Registration No. |
+|---|---|
+| Fatima Asad | 250201007 |
+| Hareem Ahad | 250201039 |
+| Abduhoo Bin Nasir | 250201043 |
+| M. Aamir Saifi | 250201069 |
+| M. Abdullah Mehmood Khan Niazi | 250201107 |
 
 ## Contents
 
 | File | What it is |
 |---|---|
-| `net.hpp` | Portable socket layer (Tutorial 3) — used by every program below |
-| `daytime_server.cpp` / `daytime_client.cpp` | Tutorial 1–2 |
-| `echo_server.cpp` / `echo_client.cpp` | Tutorial 4 |
-| `web_server.cpp` + `www/` | Tutorial 5 |
-| `frame_server.cpp` / `frame_client.cpp` | Tutorial 6 |
-| `thread_server.cpp` | Tutorial 8 (one thread per client) |
-| `select_server.cpp` | Tutorial 9 (one thread, `select()`, many clients) |
-| `chat_server.cpp` / `chat_client.cpp` | **Assignment**: the multi-user chat system (R1–R11) |
+| `code files/net.hpp` | Portable socket layer (Tutorial 3) — used by every program below |
+| `code files/daytime_server.cpp` / `daytime_client.cpp` | Tutorial 1–2 |
+| `code files/echo_server.cpp` / `echo_client.cpp` | Tutorial 4 |
+| `code files/web_server.cpp` + `www/` | Tutorial 5 |
+| `code files/frame_server.cpp` / `frame_client.cpp` | Tutorial 6 |
+| `code files/thread_server.cpp` | Tutorial 8 (one thread per client) |
+| `code files/select_server.cpp` | Tutorial 9 (one thread, `select()`, many clients) |
+| `code files/chat_server.cpp` / `chat_client.cpp` | **Assignment**: the multi-user chat system (R1–R11) |
 | `bonus_crash/crash_webserver.sh` | Bonus: crashes `web_server` with one HTTP request |
-| `CMakeLists.txt` | Builds everything in one step |
+| `code files/CMakeLists.txt` | Builds everything in one step |
 
 ## Note on two files
 
@@ -29,6 +39,8 @@ rebuilt with `net.hpp` and compiled clean with `-Wall -Wextra`.
 
 ## Build
 
+From inside `code files/`:
+
 ```
 g++ -std=c++17 -Wall -Wextra -pthread -o <name> <name>.cpp
 ```
@@ -36,7 +48,7 @@ g++ -std=c++17 -Wall -Wextra -pthread -o <name> <name>.cpp
 or just:
 
 ```
-cmake -S . -B build && cmake --build build
+cmake -S "code files" -B build && cmake --build build
 ```
 
 ## Chat protocol quick reference
