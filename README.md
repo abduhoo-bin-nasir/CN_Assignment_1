@@ -11,7 +11,7 @@ socket setup and Windows/POSIX compatibility.
 
 **Institute:** Institute of Space Technology
 
-**Program:** Computer Science, 2024–2028
+**Program:** Computer Science, 2025–2029
 
 **Development environment:** Fedora KDE, GCC, C++17
 
